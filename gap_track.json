@@ -42,7 +42,11 @@
    "pts": 263.0,
    "open_est": 26147.5,
    "method": "GIFT Nifty",
-   "actual_pct": null
+   "actual_pct": -0.17,
+   "actual_open": 25839.2,
+   "actual_call": "Gap down",
+   "right_direction": false,
+   "error_pts": -308.2
   }
  ]
 }
