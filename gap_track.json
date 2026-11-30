@@ -34,6 +34,15 @@
    "actual_call": "Gap up",
    "right_direction": false,
    "error_pts": 352.0
+  },
+  {
+   "date": "2026-11-27",
+   "call": "Big gap up",
+   "pct": 1.02,
+   "pts": 263.0,
+   "open_est": 26147.5,
+   "method": "GIFT Nifty",
+   "actual_pct": null
   }
  ]
 }
