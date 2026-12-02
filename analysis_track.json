@@ -51,6 +51,17 @@
    "confidence": "medium",
    "source": "rules",
    "headline": "Charts lean bullish. Holding above 24,685 keeps buyers in charge.",
+   "result": "right",
+   "next_close": 26150.6,
+   "next_change_pct": 2.12
+  },
+  {
+   "date": "2026-12-02",
+   "close": 25619.4,
+   "outlook": "neutral",
+   "confidence": "low",
+   "source": "rules",
+   "headline": "Mixed signals. Let a break of 25,768 or 24,685 pick the direction.",
    "result": null
   }
  ]
