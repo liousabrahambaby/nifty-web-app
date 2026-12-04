@@ -73,6 +73,15 @@
    "actual_call": "Gap up",
    "right_direction": true,
    "error_pts": -30.6
+  },
+  {
+   "date": "2026-12-04",
+   "call": "Gap up",
+   "pct": 0.23,
+   "pts": 58.0,
+   "open_est": 25706.5,
+   "method": "GIFT Nifty",
+   "actual_pct": null
   }
  ]
 }
