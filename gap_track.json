@@ -77,9 +77,9 @@
   {
    "date": "2026-12-04",
    "call": "Gap up",
-   "pct": 0.23,
-   "pts": 58.0,
-   "open_est": 25706.5,
+   "pct": 0.32,
+   "pts": 83.0,
+   "open_est": 25731.5,
    "method": "GIFT Nifty",
    "actual_pct": null
   }
