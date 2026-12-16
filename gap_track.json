@@ -146,7 +146,11 @@
    "pts": -115.1,
    "open_est": 25878.2,
    "method": "Global cues model",
-   "actual_pct": null
+   "actual_pct": -0.54,
+   "actual_open": 25791.2,
+   "actual_call": "Gap down",
+   "right_direction": true,
+   "error_pts": -87.0
   }
  ]
 }
