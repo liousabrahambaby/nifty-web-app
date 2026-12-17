@@ -146,7 +146,11 @@
    "pts": 15.5,
    "open_est": 25916.1,
    "method": "GIFT Nifty",
-   "actual_pct": null
+   "actual_pct": -0.42,
+   "actual_open": 25791.2,
+   "actual_call": "Gap down",
+   "right_direction": false,
+   "error_pts": -124.9
   },
   {
    "date": "2026-12-17",
@@ -155,7 +159,11 @@
    "pts": -159.0,
    "open_est": 25613.7,
    "method": "GIFT Nifty",
-   "actual_pct": null
+   "actual_pct": -0.27,
+   "actual_open": 25596.2,
+   "actual_call": "Gap down",
+   "right_direction": true,
+   "error_pts": -17.5
   }
  ]
 }

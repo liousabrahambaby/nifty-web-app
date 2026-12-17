@@ -128,7 +128,9 @@
    "confidence": "medium",
    "source": "rules",
    "headline": "Charts lean bullish. Holding above 25,415 keeps buyers in charge.",
-   "result": null
+   "result": "wrong",
+   "next_close": 25666.7,
+   "next_change_pct": -0.9
   },
   {
    "date": "2026-12-16",
@@ -137,6 +139,17 @@
    "confidence": "medium",
    "source": "rules",
    "headline": "Charts lean bullish. Holding above 25,415 keeps buyers in charge.",
+   "result": "wrong",
+   "next_close": 25660.2,
+   "next_change_pct": -0.44
+  },
+  {
+   "date": "2026-12-17",
+   "close": 25660.2,
+   "outlook": "neutral",
+   "confidence": "low",
+   "source": "rules",
+   "headline": "Mixed signals. Let a break of 25,944 or 25,415 pick the direction.",
    "result": null
   }
  ]
