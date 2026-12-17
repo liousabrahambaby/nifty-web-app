@@ -141,16 +141,12 @@
   },
   {
    "date": "2026-12-16",
-   "call": "Gap down",
-   "pct": -0.44,
-   "pts": -115.1,
-   "open_est": 25878.2,
-   "method": "Global cues model",
-   "actual_pct": -0.54,
-   "actual_open": 25791.2,
-   "actual_call": "Gap down",
-   "right_direction": true,
-   "error_pts": -87.0
+   "call": "Flat open",
+   "pct": 0.06,
+   "pts": 15.5,
+   "open_est": 25916.1,
+   "method": "GIFT Nifty",
+   "actual_pct": null
   },
   {
    "date": "2026-12-17",
