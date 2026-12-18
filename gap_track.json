@@ -164,6 +164,15 @@
    "actual_call": "Gap down",
    "right_direction": true,
    "error_pts": -17.5
+  },
+  {
+   "date": "2026-12-18",
+   "call": "Flat open",
+   "pct": -0.02,
+   "pts": -6.0,
+   "open_est": 25654.2,
+   "method": "GIFT Nifty",
+   "actual_pct": null
   }
  ]
 }
