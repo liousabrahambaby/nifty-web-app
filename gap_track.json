@@ -180,10 +180,10 @@
   },
   {
    "date": "2026-12-21",
-   "call": "Big gap down",
-   "pct": -1.08,
-   "pts": -278.5,
-   "open_est": 25450.0,
+   "call": "Gap down",
+   "pct": -0.62,
+   "pts": -158.5,
+   "open_est": 25570.0,
    "method": "GIFT Nifty",
    "actual_pct": null
   }
