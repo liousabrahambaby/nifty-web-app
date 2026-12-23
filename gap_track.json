@@ -190,6 +190,15 @@
    "actual_call": "Flat open",
    "right_direction": false,
    "error_pts": 160.2
+  },
+  {
+   "date": "2026-12-23",
+   "call": "Flat open",
+   "pct": -0.02,
+   "pts": -5.0,
+   "open_est": 25460.2,
+   "method": "GIFT Nifty",
+   "actual_pct": null
   }
  ]
 }
