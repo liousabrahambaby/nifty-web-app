@@ -1851,7 +1851,7 @@
   {
    "date": "2026-12-24",
    "bias": "NONE",
-   "score": 0.0,
+   "score": 0.5,
    "close": 25280.4,
    "levels": {
     "R2": 25586.5,
@@ -1861,7 +1861,7 @@
     "S2": 25100.0
    },
    "vix": 12.66,
-   "pcr": 0.64,
+   "pcr": 0.93,
    "backfilled": false,
    "outcome": null
   }
