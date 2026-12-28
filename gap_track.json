@@ -219,10 +219,10 @@
   },
   {
    "date": "2026-12-25",
-   "call": "Gap up",
-   "pct": 0.31,
-   "pts": 79.5,
-   "open_est": 25359.9,
+   "call": "Gap down",
+   "pct": -0.18,
+   "pts": -46.5,
+   "open_est": 25233.9,
    "method": "GIFT Nifty",
    "actual_pct": null
   }
