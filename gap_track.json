@@ -225,6 +225,15 @@
    "open_est": 25113.9,
    "method": "GIFT Nifty",
    "actual_pct": null
+  },
+  {
+   "date": "2026-12-30",
+   "call": "Big gap down",
+   "pct": -1.14,
+   "pts": -287.5,
+   "open_est": 24987.3,
+   "method": "GIFT Nifty",
+   "actual_pct": null
   }
  ]
 }
