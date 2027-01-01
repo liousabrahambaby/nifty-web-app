@@ -227,6 +227,17 @@
    "confidence": "low",
    "source": "rules",
    "headline": "Mixed signals. Let a break of 25,415 or 24,847 pick the direction.",
+   "result": "right",
+   "next_close": 25275.5,
+   "next_change_pct": -0.14
+  },
+  {
+   "date": "2027-01-01",
+   "close": 25275.5,
+   "outlook": "neutral",
+   "confidence": "low",
+   "source": "rules",
+   "headline": "Mixed signals. Let a break of 25,415 or 24,847 pick the direction.",
    "result": null
   }
  ]
